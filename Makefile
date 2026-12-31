@@ -41,7 +41,7 @@ build-rust-programming-language-book: ## Build the "The Rust Programming Languag
 	# as of 2026-11-05
 	cargo install mdbook --locked --version 0.5.4
 	mdbook build
-	firefox "$(RUST_BOOK_DIR)/book/index.html"
+	firefox "$(RUST_BOOK_DIR)/book/index.html" &
 
 clean: ## Clean rust projects
 	cargo clean
